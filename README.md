@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Wae-wm"><img src="https://img.shields.io/badge/PORTFOLIO-3b82f6?style=for-the-badge" alt="Portfolio" /></a>
   <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/EMAIL-ef4444?style=for-the-badge" alt="Email" /></a>
 </p>
 
@@ -18,6 +17,7 @@ I am **Waeasmah Waemudo**, a software development enthusiast who loves programmi
   <a href="https://github.com/Wae-wm/ai-companion-suite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Wae-wm&repo=ai-companion-suite&theme=github_dark" width="400" alt="ai-companion-suite" /></a>
   <a href="https://github.com/Wae-wm/FASTAPI-LM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Wae-wm&repo=FASTAPI-LM&theme=github_dark" width="400" alt="FASTAPI-LM" /></a>
   <a href="https://github.com/wchauybumrung/First_Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wchauybumrung&repo=First_Project&theme=github_dark" width="400" alt="First_Project" /></a>
+  <a href="https://github.com/Wae-wm/smart_home_iot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Wae-wm&repo=smart_home_iot-LM&theme=github_dark" width="400" alt="FASTAPI-LM" /></a>
 </p>
 
 ## 🛠️ Tech Stack
